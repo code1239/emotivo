@@ -8,28 +8,15 @@ import App from './App'
 const AppRouter = () => {
     const [selectedFoods,setSelectedFoods] = useState([])
     const [jsonArray,setJsonArray] = useState([])
-    const [selectedEmotionBefore, setSelectedEmotionBefore] = useState([])
-    const [selectedEmotionAfter, setSelectedEmotionAfter] = useState([])
-    const [mostMeal, setMostMeal] = useState("")
    
     return (
         <Router>
         <div className="Router">
-            
-            <header>
-              
-                
-            </header>
-             <UserContext.Provider key={selectedFoods.calories} value={{selectedFoods, setSelectedFoods, selectedEmotionBefore, setSelectedEmotionBefore, jsonArray,setJsonArray, selectedEmotionAfter,setSelectedEmotionAfter,
-             mostMeal, setMostMeal
-            }}>
+             <UserContext.Provider key={selectedFoods.calories} value={{selectedFoods, setSelectedFoods,  jsonArray,setJsonArray}}>
              <Route path='/' exact component={App} />              
              <Route path='/Menu/'  component={Menu} />
              </UserContext.Provider>
-        </div>
-         
-        
-        
+        </div>        
          </Router>
     )
 }
