@@ -396,8 +396,7 @@ const Menu = () => {
 
                 </div>
                 <button className="menu-button" onClick={openMenu}>MENU</button>
-            </div>
-            <div className="food-container most-meal closed">
+                <div className="food-container most-meal closed">
                             {
 
                                 menuItems.length > 0 && menuItems.map((selectedFood) => {
@@ -413,6 +412,8 @@ const Menu = () => {
                             }
                             <p className="close-button" onClick={showMost}>Close</p>
                 </div>
+            </div>
+            
             <div className="menu closed">
                 <header>
                     <h1>MENU</h1>
