@@ -28,6 +28,9 @@ body {
 }
 .most-meal {
   position: absolute;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
   top: 20%;
   left: 0;
   background-color: rgba(9, 9, 71, 0.733);
