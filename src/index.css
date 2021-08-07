@@ -30,6 +30,7 @@ body {
   position: absolute;
   display: flex;
   align-items: center;
+  width: 100%;
   flex-direction: column;
   top: 20%;
   left: 0;
