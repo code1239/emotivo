@@ -1,0 +1,202 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+
+  width: 100%;
+
+  min-height: 100vh;
+  background: radial-gradient(
+    circle,
+    rgba(63, 94, 251, 1) 0%,
+    rgba(252, 70, 107, 1) 100%
+  );
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+/* */
+.emotion-selection-menu.closed {
+  display: none;
+}
+.close-button {
+  cursor: pointer;
+}
+.most-meal {
+  position: absolute;
+  top: 20%;
+  left: 0;
+  background-color: rgba(9, 9, 71, 0.733);
+  z-index: 1;
+}
+.most-meal.closed {
+  display: none;
+}
+.emotion-selection-menu {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+.emotion-selection-menu h3 {
+  letter-spacing: 1px;
+}
+/* */
+.menu.closed {
+  display: none;
+}
+
+.menu {
+  display: initial;
+}
+.menu-button {
+  cursor: pointer;
+  margin-top: -2rem;
+  width: 30%;
+  height: 4rem;
+  border: none;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.445);
+  color: white;
+  font-size: 1.3rem;
+  letter-spacing: 4px;
+}
+
+.emotion-buttons {
+  margin-top: 1rem;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.emotion-buttons button {
+  margin: 0 1rem;
+  width: 4rem;
+  height: 4rem;
+  background: rgba(255, 255, 255, 0.849);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.emotion-buttons button:hover:focus:active {
+  background-color: rgba(200, 10, 10, 0.7);
+}
+.emotion-buttons button:hover:focus:active i {
+  color: whitesmoke;
+}
+.emotion-buttons button i {
+  font-size: 2rem;
+  color: rgb(255, 0, 43);
+}
+
+.selected-emotion-info {
+  width: 100%;
+
+  height: 5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: -5rem;
+}
+.selected-emotion-span {
+  color: rgb(121, 11, 11);
+  font-size: 1.6rem;
+}
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+header input {
+  width: 300px;
+  height: 40px;
+  border-radius: 5px;
+  outline: none;
+  border: none;
+  padding: 0 0.5rem;
+  font-size: 1rem;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+}
+.button-div {
+  display: flex;
+  align-items: center;
+  justify-content: space;
+}
+
+header button {
+  margin: 0 1rem;
+  width: 100px;
+  height: 30px;
+  border-radius: 10px;
+  outline: none;
+  border: none;
+  font-family: inherit;
+  font-weight: bold;
+  transition: all 0.1s ease-in;
+  background-color: white;
+  cursor: pointer;
+}
+header .create-menu-button {
+  width: 200px;
+  margin-left: -10px;
+}
+header .create-menu-button Link {
+  color: red;
+}
+
+header button a {
+  padding: 0.3rem 1.6rem;
+  text-decoration: none;
+}
+
+header button:hover {
+  border-radius: 50px;
+  color: white;
+  background-color: rgb(24, 24, 175);
+}
+
+.select-a-food-title {
+  margin-top: 1rem;
+}
+
+.food-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.food {
+  background-color: rgb(9, 104, 104);
+  border-radius: 50%;
+  margin: 1rem 2rem;
+  cursor: pointer;
+  border-radius: 5px;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 250px;
+  text-align: center;
+  transition: all 0.2s ease-in;
+}
+.selected {
+  border-radius: 50px;
+  opacity: 0.7;
+}
+
+.food img {
+  width: 100%;
+}
+.food-name {
+  width: 100%;
+  height: 50%;
+}
