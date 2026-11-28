@@ -1,71 +1,66 @@
-# Getting Started with Create React App
+# Emotivo
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Eat for the way you want to feel.** Emotivo is a small React app that links food to mood. Search for meals, build a menu, tell the app how you felt after eating, and it learns which meal to suggest the next time you want to feel happy, calm or energetic.
 
-## Available Scripts
+## How it works
 
-In the project directory, you can run:
+1. **Search for food.** Type a dish or ingredient; results with photos come from the [Edamam](https://www.edamam.com/) recipe API.
+2. **Build a menu.** Tap the meals you like to add them to your menu, then open **Create Menu**.
+3. **Pick a target mood.** Answer *"How do you wanna feel?"* with Happy, Energetic or Calm, and Emotivo suggests the meal that most often led to that feeling.
+4. **Give feedback.** After eating, answer *"How did you feel?"*. Your answer is stored with the meal, so the suggestions get better the more you use it.
 
-### `npm start`
+## Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- Recipe search with images via the Edamam API
+- Select and deselect meals to build a menu
+- Three moods: Happy, Energetic and Calm
+- Mood-based meal recommendation based on past feedback
+- Menu and feedback stored in Firebase Realtime Database
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Tech stack
 
-### `npm test`
+React 17, React Router 5, Firebase Realtime Database, Edamam Recipe Search API, Create React App.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Getting started
 
-### `npm run build`
+### Requirements
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Node.js 16 or newer
+- A free [Edamam](https://developer.edamam.com/) Recipe Search API application (app ID and key)
+- A [Firebase](https://firebase.google.com/) project with Realtime Database enabled
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Setup
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+git clone https://github.com/code1239/emotivo.git
+cd emotivo
+npm install
+cp .env.example .env
+```
 
-### `npm run eject`
+Fill in `.env` with your Edamam credentials and your Firebase web app config (Firebase console → Project settings → Your apps), then start the app:
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+```bash
+npm start
+```
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Open [http://localhost:3000](http://localhost:3000).
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## Scripts
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+| Command | Description |
+| --- | --- |
+| `npm start` | Start the development server |
+| `npm run build` | Production build in `build/` |
+| `npm test` | Run tests |
 
-## Learn More
+## Project structure
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-"# emotivo" 
+```
+src/
+├── App.js             # Food search page
+├── AppRouter.js       # Routes and shared state
+├── components/Food.js # Selectable meal card
+├── pages/Menu.js      # Menu, mood selection and recommendations
+└── util/firebase.js   # Firebase setup
+```

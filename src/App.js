@@ -10,8 +10,8 @@ const App = () => {
     const [foodName, setFoodName] = useState('')
    
     //API attr.
-    const APP_ID = '***'
-    const APP_KEY = '***'
+    const APP_ID = process.env.REACT_APP_EDAMAM_APP_ID
+    const APP_KEY = process.env.REACT_APP_EDAMAM_APP_KEY
     const url = `https://api.edamam.com/search?app_id=${APP_ID}&app_key=${APP_KEY}&q=${foodName}`
     //getting data from api
     const getData = async () => {
